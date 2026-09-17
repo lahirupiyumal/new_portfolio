@@ -1,15 +1,28 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
 
-:root {
-  font-family: 'Manrope', sans-serif;
-  color: #1d2a24;
-  background: #f3f0e8;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
+@theme {
+  --font-sans: 'Manrope', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --color-ink: #1d2a24;
+  --color-muted: #69736c;
+  --color-paper: #f3f0e8;
+  --color-line: #d5d8ce;
+  --color-accent: #d95f3f;
+  --color-green: #164c3a;
+  --color-card: #e7e8df;
+  --color-card-hover: #dfe4d8;
 }
 
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; min-width: 320px; }
-a { color: inherit; }
+@layer base {
+  html {
+    @apply scroll-smooth bg-paper font-sans text-ink antialiased;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply m-0 min-w-[320px];
+    line-height: normal;
+  }
+}

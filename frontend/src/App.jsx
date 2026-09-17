@@ -1,4 +1,3 @@
-import './App.css'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Hero from './sections/Hero'
@@ -9,7 +8,7 @@ import Contact from './sections/Contact'
 
 function App() {
   return (
-    <div className="app-shell">
+    <div className="mx-auto max-w-[1180px] overflow-hidden px-11 [@media(max-width:680px)]:px-5">
       <Navbar />
       <main>
         <Hero />
